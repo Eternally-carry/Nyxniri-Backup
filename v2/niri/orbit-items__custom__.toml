@@ -150,7 +150,7 @@ color_key = "secondary"
   name = "Router"
   desc = "Router wol"
   icon = "󰩩"
-  url = "https//10.31.96.254/cgi-bin/luci/admin/services/wol"
+  url = "https://10.31.96.254/cgi-bin/luci/admin/services/lan-wake"
   shortcut = "4"
   color_key = "secondray"
 
