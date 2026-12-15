@@ -200,25 +200,25 @@ builtin_ids = ["kitty", "qt"]
 community_ids = ["starship"]
 
 # NyxMellow 动态 fcitx5 皮肤（mellow 形状 + Material You 自动取色）
-# 路径中的 /home/user 为占位符，由 lib/deploy.sh 在部署时替换为实际 $HOME
+# 路径中的 /home/eternally/deploy.sh 在部署时替换为实际 $HOME
 [theme.templates.user.nyxmellow_theme]
 index = 0
-input_path = "/home/user/.local/share/fcitx5/themes/nyxmellow/templates/theme.conf"
-output_path = "/home/user/.local/share/fcitx5/themes/nyxmellow/theme.conf"
+input_path = "/home/eternally/.local/share/fcitx5/themes/nyxmellow/templates/theme.conf"
+output_path = "/home/eternally/.local/share/fcitx5/themes/nyxmellow/theme.conf"
 
 [theme.templates.user.nyxmellow_panel]
 index = 1
-input_path = "/home/user/.local/share/fcitx5/themes/nyxmellow/templates/panel.svg"
-output_path = "/home/user/.local/share/fcitx5/themes/nyxmellow/panel.svg"
+input_path = "/home/eternally/.local/share/fcitx5/themes/nyxmellow/templates/panel.svg"
+output_path = "/home/eternally/.local/share/fcitx5/themes/nyxmellow/panel.svg"
 
 [theme.templates.user.nyxmellow_highlight]
 index = 2
-input_path = "/home/user/.local/share/fcitx5/themes/nyxmellow/templates/highlight.svg"
-output_path = "/home/user/.local/share/fcitx5/themes/nyxmellow/highlight.svg"
+input_path = "/home/eternally/.local/share/fcitx5/themes/nyxmellow/templates/highlight.svg"
+output_path = "/home/eternally/.local/share/fcitx5/themes/nyxmellow/highlight.svg"
 post_hook = "if pgrep -x fcitx5 >/dev/null 2>&1; then pkill -x fcitx5; sleep 1; fcitx5 -d >/dev/null 2>&1 & fi"
 
 [wallpaper]
-directory = "/home/user/图片/Wallpapers"
+directory = "/home/eternally/图片/Wallpapers"
 fill_mode = "crop"
 
 
@@ -241,4 +241,4 @@ type = "noctalia/mpvpaper:mpvpaper"
 [plugin_settings."noctalia/mpvpaper"]
 mpv_options = "--script=~/.config/noctalia/mpv-hook.lua"
 picker_placement = "floating"
-video_directory = "/home/user/图片/Wallpapers/video"
+video_directory = "/home/eternally/图片/Wallpapers/video"
