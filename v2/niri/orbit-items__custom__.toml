@@ -159,7 +159,7 @@ color_key = "secondary"
   name = "Nikki"
   desc = "Nikki面板"
   icon = ""
-  url = "http://10.31.96.254:9090/ui/"
+  url = "http://10.31.96.254:9090/ui/zashboard/#/overview"
   shortcut = "4"
   color_key = "secondray"
 
